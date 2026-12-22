@@ -36,6 +36,12 @@ struct Runtime {
 // One entry per distinct Windows x64 runtime. Some forks share a generic
 // "dev" ID or have no ID. Every entry requires its own wait function hash.
 inline constexpr Runtime builds[] = {
+    {"Tequila 0.5.2", L"tequila.exe", "TEQUILA-BUILD-ID:109f766b574e-20261221182555;",
+     1797877921, 0x3879000, 0x14304cf, 0x1a01b20, 0x486440, 0x486750, 0x4886b0, 0x1de4,
+     parseDigest("5942ece19017f0dcbcd7d3981693f6f8b44de8203668789f615d74120cc10729")},
+    {"Tequila 0.5.1", L"tequila.exe", "TEQUILA-BUILD-ID:b24b3df80217-20261220182524;",
+     1797791350, 0x3874000, 0x142c4e7, 0x19fda98, 0x486600, 0x486910, 0x488870, 0x1de4,
+     parseDigest("68cf6d12ca2e050dc5cb2ec621ba0ad5672f0eba8d3e7f6436ec79922093f963")},
     {"Tequila 0.5.0", L"tequila.exe", "TEQUILA-BUILD-ID:f3a254a1eba8-20261220054744;",
      1797745867, 0x3656000, 0x13d6cbf, 0x19a82e0, 0x47ddc0, 0x47e0d0, 0x480030, 0x1de4,
      parseDigest("759d31c428bf54fb740f0093387e2313ea6f7b8fc88cbdcacb76c2c92567247c")},
@@ -63,6 +69,9 @@ inline constexpr Runtime builds[] = {
     {"Tequila 0.1.0", L"tequila.exe", "TEQUILA-BUILD-ID:0.1.0-20261211;",
      1796996631, 0x4220000, 0xbbe527, 0xe76658, 0x2ac3d0, 0x2ac5f0, 0x2acf00, 0x852,
      parseDigest("0167f482ad3933045dfed8c2b7a6b20a7dd882e06a9298ba963c510a6abe12a5")},
+    {"VODKA 0.9.0", L"vodka.exe", "VODKA-BUILD-ID:e71f45ab581e-20261222045308;",
+     1797916672, 0x5034000, 0x12841ff, 0x178e480, 0xcdb4e0, 0x1c8310, 0x1d13f0, 0x7ce7,
+     parseDigest("b1404613c6fefe496c83ff0b4dc1fe5d81f6fa89f7d70bd326c7dfa6ef224164")},
     {"VODKA 0.8.1", L"vodka.exe", "VODKA-BUILD-ID:da4549a76632-20261219050901;",
      1797658153, 0x4d50000, 0x1191417, 0x1532e88, 0x4d6050, 0x4d64d0, 0x4db5c0, 0x48d8,
      parseDigest("3a81b23e0b3b16366be773adaa932d2e59ff2cd69fa29f0f6732290c9088ed10")},

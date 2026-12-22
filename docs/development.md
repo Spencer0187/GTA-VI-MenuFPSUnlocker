@@ -43,10 +43,10 @@ The installer writes and flushes a temporary file in `mods`, checks it against t
 
 ```powershell
 cmake --build build/release --config Release --target package_update
-build/release/Release/update_tests.exe --verify build/release/packages/Release/MenuFPSUnlocker-v0.1.4-win64.zip
+build/release/Release/update_tests.exe --verify build/release/packages/Release/MenuFPSUnlocker-v0.1.7-win64.zip
 ```
 
-3. Use a matching stable release tag such as `v0.1.4` and attach the generated `MenuFPSUnlocker-v0.1.4-win64.zip` to that GitHub release. The packaging target runs locally and never publishes. GitHub must report the release as latest and provide its ZIP digest. Publish a higher version for corrections, since clients skip equal and older versions.
+3. Use a matching stable release tag such as `v0.1.7` and attach the generated `MenuFPSUnlocker-v0.1.7-win64.zip` to that GitHub release. The packaging target runs locally and never publishes. GitHub must report the release as latest and provide its ZIP digest. Publish a higher version for corrections, since clients skip equal and older versions.
 
 The ZIP contains the ASI and a root `SHA256SUMS.txt` with one lowercase SHA-256 digest, two spaces and `MenuFPSUnlocker.asi`. The plugin is limited to 4 MiB. Keep the versioned startup message and `ViceHookOnLoad` export for compatibility with existing updaters. The miniz license is embedded in the binary and included in the ZIP.
 
