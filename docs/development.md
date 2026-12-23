@@ -16,6 +16,13 @@ Each relevant frame event samples the current pause menu and map state directly.
 
 For a recognized blocking wait on a target screen, the plugin asks the original runtime function to poll immediately. The runtime still handles frame tokens and accounting. Ordinary polls, unrelated waits and the configured frame interval keep their original behavior. A runtime error disables the override and requests restoration of the previous callback.
 
+A nonzero menu cap adds an absolute steady-clock schedule to confirmed menu
+flip events only. The runtime still issues the original tokens, and origin
+and poll events never sleep. The schedule resets on exit, refusal of the
+timer override, or detach. Windows high-resolution waitable timers sleep
+outside the timer lock; missed deadlines rebase and do not issue catch-up
+frames. The observation build does not pace frames.
+
 ## Keeping animations at real-time speed
 
 The engine measures elapsed time and can round short frames up to the configured minimum time step. A 30 FPS minimum step of 33.3 ms would advance the affected clocks by two seconds during 60 frames rendered in one second. Removing just the wait exposed this behavior.
